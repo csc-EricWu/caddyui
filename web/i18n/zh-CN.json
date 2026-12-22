@@ -2239,6 +2239,9 @@
   "page.proxy_host_form.for_how_each_caddyfile_directive_translates_to_t": "了解每个 Caddyfile 指令如何对应下方的字段。",
   "page.proxy_host_form.form_mode": "表单模式：",
   "page.proxy_host_form.simple": "简单",
+  "page.proxy_host_form.advanced_mode": "高级",
+  "page.proxy_host_form.simple_hint": "仅显示域名、DNS 和 TLS",
+  "page.proxy_host_form.configured_hint": "仅显示已配置的分区和预览",
   "page.proxy_host_form.publish_service_workflow": "发布服务流程",
   "page.proxy_host_form.public_identity": "公开身份",
   "page.proxy_host_form.service_target": "服务目标",
@@ -3423,5 +3426,11 @@
   "page.middleware_profile_form.optional_seclang_applied_last_for_example": "（可选的 SecLang，最后应用 — 例如",
   "page.middleware_profile_form.to_silence_one_rule": "以禁用一条规则）",
   "page.middleware_profile_form.create_profile": "创建配置集",
-  "page.proxy_host_form.comma_separated_2": "以逗号分隔"
+  "page.proxy_host_form.comma_separated_2": "以逗号分隔",
+  "page.proxy_host_form.admin_only_2": "仅管理员：",
+  "page.proxy_host_form.client_certificate_ca_files_are_read_from_the_ca": "客户端证书 CA 文件由 Caddy 服务器读取，只有管理员可以设置或更改。请管理员来设置；你仍可关闭客户端证书认证。",
+  "page.proxy_host_form.these_files_were_not_set_by_an_administrator": "这些文件不是管理员设置的。Caddy 从自身文件系统读取它们，因此当此主机归非管理员账户所有时，不会带着它们部署。批准前请确认每个路径都是你信任的 CA 证书文件。",
+  "page.proxy_host_form.approve_these_ca_files": "批准这些 CA 文件",
+  "page.proxy_host_form.these_ca_files_were_not_approved_by_an_administr": "这些 CA 文件未经管理员批准，因此在客户端证书认证开启时，带它们的主机不会部署。请管理员在此主机的编辑页批准，或关闭客户端证书认证。",
+  "page.proxy_host_form.none_set": "未设置。"
 }

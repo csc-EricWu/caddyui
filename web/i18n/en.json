@@ -2239,6 +2239,9 @@
   "page.proxy_host_form.for_how_each_caddyfile_directive_translates_to_t": "for how each Caddyfile directive translates to the fields below.",
   "page.proxy_host_form.form_mode": "Form mode:",
   "page.proxy_host_form.simple": "Simple",
+  "page.proxy_host_form.advanced_mode": "Advanced",
+  "page.proxy_host_form.simple_hint": "Showing: Domain, DNS & TLS only",
+  "page.proxy_host_form.configured_hint": "Showing sections with configured values",
   "page.proxy_host_form.publish_service_workflow": "Publish service workflow",
   "page.proxy_host_form.public_identity": "Public identity",
   "page.proxy_host_form.service_target": "Service target",
@@ -3423,5 +3426,11 @@
   "page.middleware_profile_form.optional_seclang_applied_last_for_example": "(optional SecLang, applied last — for example",
   "page.middleware_profile_form.to_silence_one_rule": "to silence one rule)",
   "page.middleware_profile_form.create_profile": "Create profile",
-  "page.proxy_host_form.comma_separated_2": "Comma-separated"
+  "page.proxy_host_form.comma_separated_2": "Comma-separated",
+  "page.proxy_host_form.admin_only_2": "Admin only:",
+  "page.proxy_host_form.client_certificate_ca_files_are_read_from_the_ca": "client certificate CA files are read from the Caddy server, so only an administrator can set or change them. Ask an administrator to set them; you can still turn client certificate authentication off.",
+  "page.proxy_host_form.these_files_were_not_set_by_an_administrator": "These files were not set by an administrator. Caddy reads them from its own filesystem, so while this host is owned by a non-admin account it is not deployed with them. Check that each path is a CA certificate file you trust before approving.",
+  "page.proxy_host_form.approve_these_ca_files": "Approve these CA files",
+  "page.proxy_host_form.these_ca_files_were_not_approved_by_an_administr": "These CA files were not approved by an administrator, so a host with them is not deployed while client certificate authentication is on. Ask an administrator to approve them on the host's edit page, or turn client certificate authentication off.",
+  "page.proxy_host_form.none_set": "None set."
 }
